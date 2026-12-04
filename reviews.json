@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:31:21-08:00",
+ "updated": "2026-12-04T13:38:20-08:00",
  "google": {
   "rating": 5.0,
   "count": 3,
@@ -32,5 +32,14 @@
    }
   ]
  },
- "letters": []
+ "letters": [
+  {
+   "id": "L-20261204-laurie",
+   "name": "Laurie B.",
+   "town": "",
+   "date": "2026-12-04",
+   "source": "email",
+   "text": "I have worked with Tom Shook for many years, both as an escrow officer handing his transactions and as a client when both buying and selling properties. I can attest to the fact that Tom is very honest, trustworthy, dependable and always professional. He is truly a pleasure to work with and I would highly recommend him to anyone in need of a very knowledgeable real estate expert."
+  }
+ ]
 }
