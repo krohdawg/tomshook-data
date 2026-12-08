@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-04T13:38:20-08:00",
+ "updated": "2026-12-07T19:08:19-08:00",
  "google": {
-  "rating": 5.0,
-  "count": 3,
+  "rating": 4.8,
+  "count": 4,
   "listing_url": "https://g.page/r/Cdb4GOfeAJi2EBM",
   "write_url": "https://g.page/r/Cdb4GOfeAJi2EBM/review",
   "reviews": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21WTWJFOXNWRTlmZW1kT2FITnFRVXh0VDE5QlYzYxAB",
+    "name": "Brad Massey",
+    "stars": 4,
+    "date": "2026-12-07",
+    "first_seen": "2026-12-07",
+    "text": "Tom was instrumental in the sale of my home. I believe he truly cared about every step of the process to get the price I was looking for. This was up against a less than honorable buyer and doing it with a deadline. I’m glad Tom was in my corner."
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT200MmFESnVZMVU1Wm01NFJUbFpVbkZrTFZCTGVFRRAB",
     "name": "Tristan Daoussis",
