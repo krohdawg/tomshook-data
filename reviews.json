@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-07T19:08:19-08:00",
+ "updated": "2026-12-11T14:34:37-08:00",
  "google": {
   "rating": 4.8,
-  "count": 4,
+  "count": 5,
   "listing_url": "https://g.page/r/Cdb4GOfeAJi2EBM",
   "write_url": "https://g.page/r/Cdb4GOfeAJi2EBM/review",
   "reviews": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsT01GZFlOVzUxWTJWV1QyOVpWWEJRWms4d2QzYxAB",
+    "name": "lisa manning",
+    "stars": 5,
+    "date": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "text": "Tom helped my family purchase our home.  Tom was very thorough and paid attention to every detail.  Tom dealt with the seller so we did not have to and made the experience easy and seamless."
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT21WTWJFOXNWRTlmZW1kT2FITnFRVXh0VDE5QlYzYxAB",
     "name": "Brad Massey",
